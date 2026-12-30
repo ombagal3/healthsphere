@@ -1,5 +1,8 @@
 # HealthSphere — Healthcare & Occupational Health Management Platform
 
+Preview https://drive.google.com/file/d/1pJrYxkUvX9TVgGGJBl-Xijc6X6ktbucL/view?usp=sharing
+
+
 HealthSphere is an enterprise-grade **Healthcare Management & Occupational Health System** inspired by industrial occupational health solutions (such as Esquare Biztech Solutions).
 
 It enables corporate health departments, hospitals, and industrial facilities to digitize healthcare documentation, manage employee medical histories, schedule periodic occupational health checkups, track medicine and medical device inventories, and audit biomedical waste from generation through certified destruction.
